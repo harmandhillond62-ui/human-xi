@@ -1,0 +1,76 @@
+/* Humanix: warm paper, deep teal, ink and a restrained amber signal. */
+:root {
+  --background: #faf8f2;
+  --foreground: #172b2a;
+  --card: #fffefa;
+  --card-foreground: #172b2a;
+  --popover: #fffefa;
+  --popover-foreground: #172b2a;
+  --primary: #12645c;
+  --primary-foreground: #ffffff;
+  --secondary: #e8eee9;
+  --secondary-foreground: #173c37;
+  --muted: #eeeee8;
+  --muted-foreground: #52615d;
+  --accent: #f2dfae;
+  --accent-foreground: #463714;
+  --destructive: #a63328;
+  --border: #d8ddd5;
+  --input: #d2d9d2;
+  --ring: #12645c;
+
+  --font-heading: ui-sans-serif, system-ui, sans-serif;
+  --font-body: ui-sans-serif, system-ui, sans-serif;
+  --font-label: ui-monospace, SFMono-Regular, monospace;
+
+  --radius: 0.75rem;
+  --radius-panel: min(var(--radius), 1.25rem);
+  --shadow: 0 2px 4px color-mix(in oklch, var(--foreground) 8%, transparent), 0 16px 40px color-mix(in oklch, var(--foreground) 8%, transparent);
+
+  --hero-size: clamp(2.75rem, 6vw, 5rem);
+  --hero-mobile: clamp(2.25rem, 9vw, 3.5rem);
+  --heading-tracking: -0.04em;
+  --heading-line: 1.02;
+  --heading-weight: 650;
+  --body-size: 1rem;
+  --body-line: 1.65;
+  --content-width: 1160px;
+  --gutter: clamp(1.25rem, 4vw, 3rem);
+  --section-space: clamp(3.5rem, 7vw, 6rem);
+  --layout-gap: 1.5rem;
+  --motion-fast: 180ms;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --font-sans: var(--font-body);
+  --font-display: var(--font-heading);
+  --font-label: var(--font-label);
+  --font-mono: ui-monospace, SFMono-Regular, monospace;
+  --radius-sm: max(0px, calc(var(--radius-panel) - 4px));
+  --radius-md: var(--radius);
+  --radius-lg: var(--radius-panel);
+  --radius-xl: calc(var(--radius-panel) + 4px);
+  --shadow-raised: var(--shadow);
+  --spacing-gutter: var(--gutter);
+  --spacing-section: var(--section-space);
+  --spacing-layout: var(--layout-gap);
+  --container-content: var(--content-width);
+}
